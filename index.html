@@ -2566,7 +2566,7 @@ function nextQuestion(){
   // Cargar manifest desde archivo
   const link=document.createElement('link');
   link.rel='manifest';
-  link.href='/oracle-quiz/manifest.json';
+  link.href='./manifest.json';
   document.head.appendChild(link);
   
   // Meta theme color
@@ -2733,7 +2733,7 @@ window.addEventListener('load',()=>{
 // ── REGISTRAR SERVICE WORKER ──────────────
 if('serviceWorker' in navigator){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('/oracle-quiz/pwabuilder-sw.js')
+    navigator.serviceWorker.register('./pwabuilder-sw.js')
       .then(reg=>console.log('✅ Service Worker registrado',reg))
       .catch(err=>console.log('❌ Error Service Worker',err));
   });

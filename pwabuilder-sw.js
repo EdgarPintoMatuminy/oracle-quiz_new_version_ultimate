@@ -1,9 +1,9 @@
 const CACHE_NAME = 'oracle-quiz-cache-v1';
 const APP_SHELL = [
-  '/oracle-quiz/index.html',
-  '/oracle-quiz/manifest.json',
-  '/oracle-quiz/icons/icon-192.png',
-  '/oracle-quiz/icons/icon-512.png'
+  './index.html',
+  './manifest.json',
+  './icons/icon-192.png',
+  './icons/icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -33,7 +33,7 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
           return response;
         })
-        .catch(() => caches.match('/oracle-quiz/index.html'));
+        .catch(() => caches.match('./index.html'));
     })
   );
 });
